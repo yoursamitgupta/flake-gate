@@ -1,0 +1,28 @@
+{
+  "name": "flake-gate",
+  "version": "0.1.0",
+  "description": "Sub-100ms System-1 CI/CD flaky test vs. real regression classifier",
+  "type": "module",
+  "main": "./src/index.ts",
+  "bin": {
+    "flake-gate": "./bin/flake-gate.ts"
+  },
+  "scripts": {
+    "test": "node --test test/suite.test.ts",
+    "benchmark": "node scripts/benchmark.ts"
+  },
+  "keywords": [
+    "ci-cd",
+    "flaky-tests",
+    "playwright",
+    "junit",
+    "regression",
+    "system-1",
+    "quality-engineering"
+  ],
+  "author": "Amit Gupta",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

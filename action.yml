@@ -1,0 +1,13 @@
+name: 'Flake-Gate System-1 CI Classifier'
+description: 'Sub-100ms flaky test vs. real regression gate for JUnit/Playwright XML reports'
+inputs:
+  junit-path:
+    description: 'Path to JUnit XML report'
+    required: true
+  git-diff:
+    description: 'Changed files summary'
+    required: false
+    default: ''
+runs:
+  using: 'node20'
+  main: 'bin/flake-gate.ts'
