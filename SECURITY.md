@@ -11,4 +11,4 @@ Parses XML reports read-only and outputs deterministic AUTO_RETRY_FLAKE / BLOCK_
 | :--- | :--- |
 | `main` / latest | Yes |
 
-Please report security vulnerabilities privately to **amitgupta.tci@gmail.com** (48-hour acknowledgment SLA).
+Please report security vulnerabilities privately to **32707843+yoursamitgupta@users.noreply.github.com** (48-hour acknowledgment SLA).
